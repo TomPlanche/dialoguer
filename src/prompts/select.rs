@@ -196,7 +196,7 @@ impl Select<'_> {
         }
 
         if self.items.is_empty() {
-            return Err(io::Error::new(
+            Err(io::Error::new(
                 io::ErrorKind::Other,
                 "Empty list of items given to `Select`",
             ))?;
